@@ -7,5 +7,5 @@ This wiki contains notes for topics covered during my final class at Code Fellow
 * [00: How To Problem Solve](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/00---How-To-Problem-Solve)
 * [01: Node, TDD, Travis](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/01---Node,-TDD,-Travis)
 * [02: Classes, Inheritance, Functional..](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/02-Classes,-Inheritance,-Functional..)
-* []()
-* [04: Buffer](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/04-Buffers)
+* [03: Async](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/03-Async)
+* [04: Node.js Buffer](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/04-Buffers)
