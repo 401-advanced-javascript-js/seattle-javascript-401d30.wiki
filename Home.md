@@ -8,4 +8,4 @@ This wiki contains notes for topics covered during my final class at Code Fellow
 * [01: Node, TDD, Travis](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/01---Node,-TDD,-Travis)
 * [02: Classes, Inheritance, Functional..](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/02-Classes,-Inheritance,-Functional..)
 * []()
-* [04: https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/04-Buffers]()
+* [04: Buffer](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/04-Buffers)
