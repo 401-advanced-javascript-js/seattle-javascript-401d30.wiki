@@ -9,3 +9,7 @@ This wiki contains notes for topics covered during my final class at Code Fellow
 * [02: Classes, Inheritance, Functional..](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/02-Classes,-Inheritance,-Functional..)
 * [03: Async](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/03-Async)
 * [04: Node.js Buffer](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/04-Buffers)
+* [05: Linked List](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/05-Linked-List)
+### Week 2
+* [06: HTTP and REST](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/06-HTTP-and-REST)
+* [07: ExpressJS](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/07-Express)
