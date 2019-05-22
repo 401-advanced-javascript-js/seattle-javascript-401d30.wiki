@@ -13,3 +13,4 @@ This wiki contains notes for topics covered during my final class at Code Fellow
 ### Week 2
 * [06: HTTP and REST](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/06-HTTP-and-REST)
 * [07: ExpressJS](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/07-Express)
+* [08: Data Modeling](https://github.com/401-advanced-javascript-js/seattle-javascript-401d30/wiki/08---Data-Modeling)
