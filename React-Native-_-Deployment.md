@@ -1,3 +1,26 @@
+## [Deployment Checklist](https://medium.com/the-react-native-log/checklist-to-deploy-react-native-to-production-47157f8f85ed)
+### Apple
+* Create a development account with apple
+* Add app icons
+* Add splash screens
+* Create a new explicit app id on developer.apple.com
+* Select your explicit app id as the bundle identifier in Xcode
+* Create development and production certificates for your app
+* Create development and production provisioning profiles for your app
+* Create app in iTunes Connect
+* Upload
+
+### Android
+* Create Google Play Developer Account
+* Add app icons
+* Add splash screens
+* Update the package name of your application
+* Generate the Signed Production APK
+* Create app in the Google Play Console
+* Upload
+
+***
+
 ## The Different Parts of a React Native App
 1. **The native code**: manage the native stuff. (Objective-C or Java)
 2. **The JavaScript code**: use different APIs to interact with the underlying native implementations.
