@@ -21,7 +21,8 @@
 
 ***
 
-## The Different Parts of a React Native App
+## [The Different Parts of a React Native App](https://medium.com/react-native-training/understanding-react-native-deployments-6e54157920b7)
+
 1. **The native code**: manage the native stuff. (Objective-C or Java)
 2. **The JavaScript code**: use different APIs to interact with the underlying native implementations.
 
